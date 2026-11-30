@@ -19,7 +19,7 @@ Ví dụ yêu cầu, có thể dùng bằng ngôn ngữ tự nhiên với bất 
 - “Đọc AGENTS.md và skill project-navigator; tìm yêu cầu mới nhất cho Job Matching.”
 - “Dùng hireus-workflow triển khai phần xác nhận dữ liệu theo tiêu chí đã thống nhất.”
 - “Trong backend, dùng backend-quality review diff hiện tại, chỉ báo lỗi có căn cứ.”
-- “Trong documents, kiểm tra bản Markdown/HTML theo template Week02, chưa sửa bài nguồn.”
+- “Trong documents, kiểm tra bản Markdown/HTML theo template PA02, chưa sửa bài nguồn.”
 - “Làm Job Matching”: agent tự cập nhật main của repo liên quan trước khi sửa.
 - “Chuẩn bị push phần vừa làm: lấy thay đổi remote, rà tài liệu cũ, sửa phần sai và tổng hợp kết quả.”
 - “Push bị non-fast-forward: kiểm tra upstream, tích hợp thay đổi và kiểm tra lại tài liệu.”

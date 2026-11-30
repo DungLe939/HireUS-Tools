@@ -11,15 +11,15 @@ Skill dùng được bằng cách đọc file trực tiếp trong agent đang ch
 
 ## Tìm đúng nguồn
 
-- Nghiệp vụ hiện tại: [Requirements Analysis](../../../documents/docs/Week02/Submission/Requirements_Analysis.md).
+- Nghiệp vụ hiện tại: [Requirements Analysis PA02](../../../documents/docs/PA02/Submission/Requirements_Analysis.md).
   Chỉ đọc phần FR/BR/NFR, use case và prototype của phân hệ liên quan.
 - Bối cảnh, nhân sự và kế hoạch ban đầu:
-  [Proposal](../../../documents/docs/Week01/Submission/Project_Proposal.md).
+  [Proposal PA01](../../../documents/docs/PA01/Submission/Project_Proposal.md).
 - Bài nguồn và research giải thích quá trình hình thành yêu cầu; chúng không tự
   thay thế bản mới hơn. Với mâu thuẫn, ưu tiên phiên bản nội dung mới nhất theo quy tắc nguồn.
 - Tiến độ: kiểm tra code, tests và artifacts trên nhánh thực tế.
   Timeline và metadata bài nộp không chứng minh đã triển khai, đã nộp hoặc được duyệt.
-- Bài nộp: đọc template/thông báo của đợt tương ứng tại `documents/docs/Week*/Material/`.
+- Bài nộp: đọc template/thông báo của đợt tương ứng tại `documents/docs/PA*/Material/` (gồm `PA01`–`PA04`).
   Với PDF hoặc hình, đọc cả nội dung trực quan cần cho câu hỏi.
 
 ## Đọc theo phạm vi
