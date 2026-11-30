@@ -1,7 +1,7 @@
 # Bản đồ nghiệp vụ để bắt đầu một epic
 
 Nguồn hiện tại:
-[Requirements Analysis](../../../../documents/docs/Week02/Submission/Requirements_Analysis.md).
+[Requirements Analysis PA02](../../../../documents/docs/PA02/Submission/Requirements_Analysis.md).
 Chọn bản nội dung mới nhất theo
 [quy tắc nguồn](../../../../documents/.agents/rules/source-of-truth.md).
 Bảng này hướng dẫn cần đọc gì, không thay thế FR/BR/NFR hoặc công thức trong nguồn.
