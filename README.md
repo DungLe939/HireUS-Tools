@@ -37,6 +37,8 @@ cá nhân, không chạy update --remote để thay thế bước kiểm tra và
 
 ## Làm việc cùng AI coding agent
 
+Khi mở workspace trong VS Code, [.vscode/settings.json](.vscode/settings.json) chọn chế độ `easy` cho tiện ích PlantUML Markdown Preview.
+
 Client Gemini qua Trạm Mây cho công cụ local: [cấu hình và cách gọi](scripts/README.md).
 
 Đọc [AGENTS.md](AGENTS.md) để chọn hướng dẫn phù hợp. Mở workspace ở gốc khi
